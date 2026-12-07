@@ -1,0 +1,32 @@
+name: scanstack_mobile
+description: "Multi-page document scanner for Android and iOS (camera + Wi-Fi eSCL/AirScan scanners)."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  cupertino_icons: ^1.0.8
+  cunning_document_scanner: ^3.1.0
+  nsd: ^5.0.1
+  http: ^1.6.0
+  xml: ^7.2.0
+  pdf: ^3.13.1
+  image: ^4.13.1
+  path_provider: ^2.1.6
+  path: ^1.9.1
+  uuid: ^4.6.0
+  shared_preferences: ^2.5.6
+  share_plus: ^13.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
